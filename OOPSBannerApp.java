@@ -1,20 +1,21 @@
 /**
  * OOPS Banner Application.
- * This version implements UC2: Displaying "OOPS" as a 7-line ASCII banner.
+ * This version implements UC3: Refactoring to use String.join() for memory efficiency.
  *
  * @author Hiten Raj
- * @version 2.0
+ * @version 3.0
  */
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
-        // UC2: Rendering "OOPS" using a 7-line grid of asterisks and spaces
-        System.out.println("  *** *** **** **** ");
-        System.out.println(" * * * * * * * ");
-        System.out.println(" * * * * * * * ");
-        System.out.println(" * * * * **** **** ");
-        System.out.println(" * * * * * *");
-        System.out.println(" * * * * * *");
-        System.out.println("  *** *** * **** ");
+        // UC3: Using String.join to build each line of the 7-line grid
+        // This avoids the overhead of the '+' operator and intermediate objects.
+        System.out.println(String.join("", "  *** ", " *** ", " **** ", " **** "));
+        System.out.println(String.join("", " * *", " * *", " * *", " * "));
+        System.out.println(String.join("", " * *", " * *", " * *", " * "));
+        System.out.println(String.join("", " * *", " * *", " **** ", " **** "));
+        System.out.println(String.join("", " * *", " * *", " * ", "    * "));
+        System.out.println(String.join("", " * *", " * *", " * ", "    * "));
+        System.out.println(String.join("", "  *** ", " *** ", " * ", " **** "));
     }
 }
