@@ -1,19 +1,20 @@
 /**
  * OOPS Banner Application.
- * This class serves as the container for the application's logic and data.
- * It fulfills Use Case 1 (UC1) by printing the literal text "OOPS".
+ * This version implements UC2: Displaying "OOPS" as a 7-line ASCII banner.
  *
  * @author Hiten Raj
- * @version 1.0
+ * @version 2.0
  */
 public class OOPSBannerApp {
 
-    /**
-     * The main method is the entry point for the Java application.
-     * * @param args Command line arguments (unused in this initial version).
-     */
     public static void main(String[] args) {
-        // Output the String literal to the console
-        System.out.println("OOPS");
+        // UC2: Rendering "OOPS" using a 7-line grid of asterisks and spaces
+        System.out.println("  *** *** **** **** ");
+        System.out.println(" * * * * * * * ");
+        System.out.println(" * * * * * * * ");
+        System.out.println(" * * * * **** **** ");
+        System.out.println(" * * * * * *");
+        System.out.println(" * * * * * *");
+        System.out.println("  *** *** * **** ");
     }
 }
