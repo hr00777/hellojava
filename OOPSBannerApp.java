@@ -1,21 +1,27 @@
 /**
  * OOPS Banner Application.
- * This version implements UC3: Refactoring to use String.join() for memory efficiency.
+ * This version implements UC4: Using String arrays and loops for modularity.
  *
  * @author Hiten Raj
- * @version 3.0
+ * @version 4.0
  */
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
-        // UC3: Using String.join to build each line of the 7-line grid
-        // This avoids the overhead of the '+' operator and intermediate objects.
-        System.out.println(String.join("", "  *** ", " *** ", " **** ", " **** "));
-        System.out.println(String.join("", " * *", " * *", " * *", " * "));
-        System.out.println(String.join("", " * *", " * *", " * *", " * "));
-        System.out.println(String.join("", " * *", " * *", " **** ", " **** "));
-        System.out.println(String.join("", " * *", " * *", " * ", "    * "));
-        System.out.println(String.join("", " * *", " * *", " * ", "    * "));
-        System.out.println(String.join("", "  *** ", " *** ", " * ", " **** "));
+        // UC4: Storing banner lines in a centralized String array
+        String[] bannerLines = {
+            String.join("", "  *** ", " *** ", " **** ", " **** "),
+            String.join("", " * *", " * *", " * *", " * "),
+            String.join("", " * *", " * *", " * *", " * "),
+            String.join("", " * *", " * *", " **** ", " **** "),
+            String.join("", " * *", " * *", " * ", "    * "),
+            String.join("", " * *", " * *", " * ", "    * "),
+            String.join("", "  *** ", " *** ", " * ", " **** ")
+        };
+
+        // Using an enhanced for-loop to traverse and print the array
+        for (String line : bannerLines) {
+            System.out.println(line);
+        }
     }
 }
