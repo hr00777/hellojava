@@ -1,14 +1,15 @@
 /**
  * OOPS Banner Application.
- * This version implements UC4: Using String arrays and loops for modularity.
+ * This version implements UC5: Combining array declaration and initialization.
  *
  * @author Hiten Raj
- * @version 4.0
+ * @version 5.0
  */
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
-        // UC4: Storing banner lines in a centralized String array
+        // UC5: Single-statement array declaration and initialization
+        // Using String.join() calls directly within the array setup
         String[] bannerLines = {
             String.join("", "  *** ", " *** ", " **** ", " **** "),
             String.join("", " * *", " * *", " * *", " * "),
@@ -19,7 +20,7 @@ public class OOPSBannerApp {
             String.join("", "  *** ", " *** ", " * ", " **** ")
         };
 
-        // Using an enhanced for-loop to traverse and print the array
+        // Enhanced for loop to iterate and display the patterns efficiently
         for (String line : bannerLines) {
             System.out.println(line);
         }
